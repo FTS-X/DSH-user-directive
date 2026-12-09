@@ -11,6 +11,7 @@
 | 方式 | 操作 |
 |---|---|
 | 已发布到 npm | 插件管理页 → Plugins → Add plugin → 输入包名 `dsh-user-directive` |
+| 下载 zip | [下载最新源码](https://github.com/FTS-X/DSH-user-directive/archive/refs/heads/main.zip) → 解压 → Add plugin → 选择解压出的 `DSH-user-directive-main` 目录 |
 | 本地目录 | 插件管理页 → Plugins → Add plugin → 选择插件目录 |
 | 命令行 | `plugin_manager` 的 `install_bundle`，`target` 指向包目录或包名 |
 
@@ -23,7 +24,7 @@ git clone https://github.com/FTS-X/DSH-user-directive.git
 # 然后：插件管理页 → Add plugin → 选择克隆下来的目录
 ```
 
-插件零运行时依赖、无构建步骤，克隆即可用。
+插件零运行时依赖、无构建步骤，克隆/解压即可用。
 
 ## 数据与隐私
 
