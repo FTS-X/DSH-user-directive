@@ -1,0 +1,78 @@
+{
+  "name": "dsh-user-directive",
+  "version": "1.5.1",
+  "description": "把用户自己的提示词设为 DSH 的基准规范：左侧栏入口 + 编辑面板，可限定在全部或指定工作区生效。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "cordis",
+    "prompt",
+    "system-prompt",
+    "directive",
+    "obsidian"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "FTS-X",
+    "url": "https://github.com/FTS-X"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FTS-X/DSH-user-directive.git"
+  },
+  "homepage": "https://github.com/FTS-X/DSH-user-directive#readme",
+  "bugs": {
+    "url": "https://github.com/FTS-X/DSH-user-directive/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    },
+    "install": {
+      "preferred": "git",
+      "git": "https://github.com/FTS-X/DSH-user-directive.git"
+    },
+    "compatibility": {
+      "dsh": ">=0.2.2-rc.1 <0.3.0",
+      "profiles": [
+        "desktop",
+        "web"
+      ],
+      "dshReleases": {
+        "0.2.2-rc.5": "compatible"
+      }
+    }
+  }
+}

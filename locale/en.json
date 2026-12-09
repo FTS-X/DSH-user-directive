@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "User directive",
+    "description": "Adds a User directive entry to the left sidebar; opening it shows an editor that rewrites your baseline text, saves it live, and can pause or clear it. The text becomes the first section of the system prompt and is injected before every model step, so formatting and delivery rules such as \"always answer with an Obsidian-ready .md file\" hold for the whole session. It reads and writes one Markdown file under your DSH home (or the file named in the row config) and adds no model requests of its own."
+  }
+}

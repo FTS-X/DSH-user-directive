@@ -1,0 +1,4 @@
+- insert:
+    - id: user-directive
+      name: dsh-user-directive
+      config: {}
